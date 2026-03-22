@@ -1,0 +1,9 @@
+{
+	"origins": [
+		"https://pedramktb.com",
+		"https://www.pedramktb.com"
+	],
+	"originsRegex": [
+		"http://localhost:[0-9]+"
+	]
+}
